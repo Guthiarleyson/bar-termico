@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bar Térmico</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="console">
+  <section class="screen" aria-live="polite">
+    <div class="hud"><span id="money">$0</span><span id="cust">Cliente 1/6</span><span id="timer" title="Tempo até o copo encher">10 s</span></div>
+    <div class="scene">
+      <div class="cust">
+        <div class="bname" id="bname"></div>
+        <div id="face" role="img" aria-label="Retrato do cliente"></div>
+        <div class="bubble" id="order"></div>
+      </div>
+      <div class="mid">
+        <div class="pipes">
+          <div class="pipe c"><i></i><div class="stream" id="sc"></div></div>
+          <div class="pipe h"><i></i><div class="stream" id="sh"></div></div>
+        </div>
+        <div class="cup"><div id="water"></div></div>
+      </div>
+      <div class="side">
+        <div id="tnow">--°C</div>
+        <div class="thermo">
+          <div class="tube"><div id="tfill"></div><div id="tband"></div></div>
+          <div class="scale"><span id="sHot"></span><span id="sCold"></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="alert" id="alert" role="status" hidden></div>
+    <div class="over" id="over"></div>
+  </section>
+  <section class="controls">
+    <div class="row"><span>Fria <span id="cTemp"></span></span><span id="tap">Saindo: --°C</span><span>Quente <span id="hTemp"></span></span></div>
+    <div class="track" id="track" tabindex="0" role="slider" aria-label="Mistura de água fria e quente" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+      <div class="knob" id="knob"></div>
+    </div>
+    <div class="hint" id="hint"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
