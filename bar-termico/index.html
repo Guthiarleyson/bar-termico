@@ -10,10 +10,14 @@
 <body>
 <main class="console">
   <section class="screen" aria-live="polite">
-    <div class="hud"><span id="money">$0</span><span id="cust">Cliente 1/6</span><span id="timer" title="Tempo até o copo encher">10 s</span></div>
+    <div class="hud">
+      <button type="button" id="menu" aria-label="Pausar e abrir o menu" hidden><i></i><i></i></button>
+      <span id="cust" title="Nível">Nível 1/6</span>
+      <span id="money" title="Dinheiro">$0</span>
+      <span id="timer" title="Tempo até o copo encher">10s</span>
+    </div>
     <div class="scene">
       <div class="cust">
-        <div class="bname" id="bname"></div>
         <div id="face" role="img" aria-label="Retrato do cliente"></div>
         <div class="bubble" id="order"></div>
       </div>
@@ -25,7 +29,7 @@
         <div class="cup"><div id="water"></div></div>
       </div>
       <div class="side">
-        <div id="tnow">--°C</div>
+        <div id="tnow">--°</div>
         <div class="thermo">
           <div class="tube"><div id="tfill"></div><div id="tband"></div></div>
           <div class="scale"><span id="sHot"></span><span id="sCold"></span></div>
@@ -34,13 +38,13 @@
     </div>
     <div class="alert" id="alert" role="status" hidden></div>
     <div class="over" id="over"></div>
+    <div class="over pause" id="pause" hidden></div>
   </section>
   <section class="controls">
-    <div class="row"><span>Fria <span id="cTemp"></span></span><span id="tap">Saindo: --°C</span><span>Quente <span id="hTemp"></span></span></div>
     <div class="track" id="track" tabindex="0" role="slider" aria-label="Mistura de água fria e quente" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+      <span class="end l" id="cTemp"></span><span class="end r" id="hTemp"></span>
       <div class="knob" id="knob"></div>
     </div>
-    <div class="hint"><span id="hint"></span><button type="button" id="quit" hidden>Encerrar run</button></div>
   </section>
 </main>
 
