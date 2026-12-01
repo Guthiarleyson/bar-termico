@@ -10,24 +10,11 @@ Você é o atendente de um bar: cada cliente pede uma bebida numa temperatura e 
 - A dificuldade cresce da fase 1 à 6: tolerância menor, copo enche mais rápido e surgem perturbações durante o enchimento (**correnteza** que empurra a barra, **queda de temperatura** de uma fonte e **torneira travada**). A fase 6 é a final e a mais difícil.
 - Teste rápido de uma fase: abra `index.html?fase=4`.
 
+## Pontuação (dinheiro = pontos)
+Por cliente: **precisão** (até $12, cai linearmente até $0 com erro de 2× a tolerância) + bônus **Exato** (+$8, erro ≤ tol/4) ou **Perfeito** (+$4, erro ≤ tol/2) + **estabilidade** (até $6, % do enchimento dentro da tolerância) + **combo** (+$3 por cliente seguido "na medida", máx. +$12), tudo vezes o multiplicador da fase (×1 a ×1,5). Erro grave (> 2× tolerância) custa $6. O total nunca fica negativo. Valores em `SCORE`, no topo de `script.js`.
+
+## Placar
+Ao fim da run (6 clientes ou "Encerrar run") quem entra no TOP 10 digita uma sigla de exatamente 3 letras. O placar fica no `localStorage` (chave `barTermico.placar.v1`). Runs com `?fase=N` não pontuam no placar.
+
 ## Ajustar a dificuldade
 Edite a tabela `FASES` no topo de `script.js` (tolerância, tempo do copo, perturbações). Os campos estão comentados lá. Use `atk:null` para uma fase sem perturbações.
-
-## Física envolvida
-- Temperatura × calor
-- Escalas Celsius e Kelvin: K = °C + 273,15
-- Q = m · c · ΔT
-- Equilíbrio térmico: **T = (m₁·T₁ + m₂·T₂) / (m₁ + m₂)**
-
-## Estrutura
-- `index.html` – estrutura da página
-- `style.css` – visual e layout responsivo
-- `script.js` – regras do jogo e cálculo da mistura
-
-## Rodar localmente
-Abra o `index.html` no navegador. Não precisa instalar nada.
-
-## Publicar no GitHub Pages
-1. Suba os arquivos na raiz do repositório.
-2. Em **Settings → Pages**, escolha a branch `main` e a pasta `/ (root)`.
-3. O jogo fica em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
