@@ -22,16 +22,16 @@
         combo    chance (0-1) de duas perturbações ao mesmo tempo
    ===================================================================== */
 const FASES=[
-  {name:"Rafael",tag:"Iniciante",img:"img/Nivel1.jpeg",order:["Chá de camomila",60],hot:90,cold:10,tol:4,dur:10,atk:null},
-  {name:"Gabi",tag:"Atento",img:"img/Nivel2.jpeg",order:["Banho do bebê",37],hot:90,cold:10,tol:3.6,dur:10,
+  {name:"Rafael",tag:"Iniciante",img:"img/level1.jpeg",order:["Chá de camomila",60],hot:90,cold:10,tol:4,dur:10,atk:null},
+  {name:"Gabi",tag:"Atento",img:"img/level2.jpeg",order:["Banho do bebê",37],hot:90,cold:10,tol:3.6,dur:10,
    atk:{types:["drop"],every:[4.5,6.5],warn:1.8,power:.5}},
-  {name:"Jahynne",tag:"Exigente",img:"img/Nivel3.jpeg",order:["Café com leite",70],hot:90,cold:20,tol:3.2,dur:9.5,
+  {name:"Jahynne",tag:"Exigente",img:"img/level3.jpeg",order:["Café com leite",70],hot:90,cold:20,tol:3.2,dur:9.5,
    atk:{types:["drop","drift"],every:[4,5.5],warn:1.5,power:.7}},
-  {name:"Gabriell",tag:"Implacável",img:"img/Nivel4.jpeg",order:["Chimarrão",75],hot:95,cold:15,tol:2.8,dur:9,
+  {name:"Gabriell",tag:"Implacável",img:"img/level4.jpeg",order:["Chimarrão",75],hot:95,cold:15,tol:2.8,dur:9,
    atk:{types:["drop","drift","jam"],every:[3.4,4.6],warn:1.2,power:.85}},
-  {name:"Jonaldo",tag:"Mestre",img:"img/Nivel5.jpeg",order:["Banho gelado pós-treino",15],hot:60,cold:5,tol:2.4,dur:8.5,
+  {name:"Jonaldo",tag:"Mestre",img:"img/level5.jpeg",order:["Banho gelado pós-treino",15],hot:60,cold:5,tol:2.4,dur:8.5,
    atk:{types:["drop","drift","jam"],every:[2.8,3.8],warn:.9,power:1}},
-  {name:"Irenaldo",tag:"Final",img:"img/Nivel6.jpeg",order:["Sopa morna",55],hot:80,cold:20,tol:2,dur:8,
+  {name:"Irenaldo",tag:"Físico",img:"img/level6.jpeg",order:["Sopa morna",55],hot:80,cold:20,tol:2,dur:8,
    atk:{types:["drop","drift","jam"],every:[2.2,3],warn:.65,power:1.2,combo:.35}}
 ];
 /* =====================================================================
